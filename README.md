@@ -14,12 +14,13 @@ If you use this repository, please consider citing our paper:
 ```bibtex
 @article{singh2026SoilNet,
          title = {SoilNet: A multimodal multitask model for hierarchical classification of soil horizons},
+         author = {Singh, Vipin and Chiaburu, Teodor and Eberhardt, Einar and Broda, Stefan and Prüssing, Joey and Haußer, Frank and Bießmann, Felix},
          journal = {Geoderma},
          volume = {466},
          pages = {117684},
          year = {2026},
          issn = {0016-7061},
-         doi = {https://doi.org/10.1016/j.geoderma.2026.117684},
+         doi = {10.1016/j.geoderma.2026.117684},
          url = {https://www.sciencedirect.com/science/article/pii/S0016706126000121}
 }
 ```
